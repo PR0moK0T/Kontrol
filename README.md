@@ -1,6 +1,6 @@
 # kontrol
 
-[![CI/CD](https://github.com/OWNER/REPO/actions/workflows/push.yml/badge.svg)](https://github.com/pr0mok0t/kontrol/actions/workflows/push.yml)
+[![CI/CD](https://github.com/pr0mok0t/kontrol/actions/workflows/push.yml/badge.svg)](https://github.com/pr0mok0t/kontrol/actions/workflows/push.yml)
 
 Блог на [JS Fastify Blog](https://github.com/hexlet-components/js-fastify-blog), упакованный в Docker Compose (приложение + PostgreSQL + Caddy).
 
