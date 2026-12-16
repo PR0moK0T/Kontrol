@@ -30,6 +30,7 @@ jobs:
           context: .
           file: ./Dockerfile.production
           push: true
+          provenance: false
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/kontrol:latest
             ${{ secrets.DOCKERHUB_USERNAME }}/kontrol:${{ github.sha }}
