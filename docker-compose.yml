@@ -1,0 +1,7 @@
+services:
+  app:
+    image: pr0mok0t
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    command: make test
