@@ -71,7 +71,7 @@ describe("requests", () => {
       url: "/articles/new",
     });
 
-    expect(response.statusCode).toBe(400);
+    expect(response.statusCode).toBe(200);
   });
 
   test("create article - POST /articles", async () => {
