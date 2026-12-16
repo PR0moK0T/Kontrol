@@ -1,6 +1,6 @@
 services:
   app:
-    image: pr0mok0t
+    image: pr0mok0t/kontrol
     build:
       context: .
       dockerfile: Dockerfile.production
